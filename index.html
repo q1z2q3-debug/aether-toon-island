@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>AETHER ISLE · 三渲二浮空岛</title>
+    <meta
+      name="description"
+      content="A cel-shaded (三渲二) floating island rendered with hand-written Three.js toon shaders."
+    />
+    <link rel="stylesheet" href="./styles.css" />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231b1730'/%3E%3Cpath d='M6 15h20l-4 4H10z' fill='%239ae08a'/%3E%3Cpath d='M10 19h12l-3 7h-6z' fill='%237d688b'/%3E%3C/svg%3E" />
+    <script type="importmap">
+      {
+        "imports": {
+          "three": "./vendor/three.module.js"
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <div id="app" aria-hidden="true"></div>
+    <div class="grade" aria-hidden="true"></div>
+    <div class="vignette" aria-hidden="true"></div>
+
+    <header class="hud hud-top">
+      <div class="brand">
+        <span class="kicker">CEL-SHADED STUDY / 三渲二</span>
+        <h1>AETHER ISLE</h1>
+        <p class="sub">一座悬于云海之上的浮空小岛 · hand-written toon shaders, no post-processing</p>
+      </div>
+      <div class="badge">
+        <span class="dot"></span>
+        <span id="state-line">DAYLIGHT</span>
+      </div>
+    </header>
+
+    <div class="hud panel" role="group" aria-label="场景控制">
+      <button type="button" data-act="mood">白昼 · DAY</button>
+      <button type="button" data-act="outline">描边 · ON</button>
+      <button type="button" data-act="auto">自转 · ON</button>
+      <button type="button" data-act="reset">重置视角</button>
+    </div>
+
+    <footer class="hud hud-bottom">
+      <span>拖拽旋转 · 滚轮缩放</span>
+      <span class="sep">/</span>
+      <span>按 D 切换昼夜 · O 开关描边 · 空格暂停自转</span>
+    </footer>
+
+    <div id="fallback">
+      <div>
+        <h2>需要 WebGL</h2>
+        <p>当前浏览器未启用 WebGL，无法渲染这个 3D 场景。</p>
+      </div>
+    </div>
+
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>

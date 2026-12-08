@@ -1,0 +1,17 @@
+{
+  "name": "aether-toon-island",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A cel-shaded (三渲二) floating island built with hand-written Three.js toon shaders.",
+  "type": "module",
+  "scripts": {
+    "serve": "node tools/serve.mjs 8080",
+    "check": "node tools/check.mjs",
+    "shot": "node tools/screenshot.mjs"
+  },
+  "keywords": ["threejs", "toon-shading", "cel-shading", "webgl", "3d"],
+  "license": "MIT",
+  "devDependencies": {
+    "playwright": "^1.49.0"
+  }
+}
