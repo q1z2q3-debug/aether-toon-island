@@ -648,7 +648,6 @@ export function createWorld(scene, camera) {
   const grass = toonMesh(buildGrassPlate(), 'grass', {
     vertexColors: true,
     outlineWidth: 1.6,
-    shadeLow: -0.05,
     shadeLow: 0.1,
     shadeHigh: 0.62,
     rimStrength: 0.45,

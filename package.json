@@ -7,11 +7,13 @@
   "scripts": {
     "serve": "node tools/serve.mjs 8080",
     "check": "node tools/check.mjs",
-    "shot": "node tools/screenshot.mjs"
+    "shot": "node tools/screenshot.mjs",
+    "build:standalone": "node tools/build-standalone.mjs"
   },
   "keywords": ["threejs", "toon-shading", "cel-shading", "webgl", "3d"],
   "license": "MIT",
   "devDependencies": {
+    "esbuild": "^0.24.0",
     "playwright": "^1.49.0"
   }
 }

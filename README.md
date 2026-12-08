@@ -18,7 +18,8 @@ code and every surface is lit by a two-step ramp with an inverted-hull outline.
 | `src/main.js` | Renderer, orbit camera with inertia, HUD wiring, animation loop, URL params |
 | `vendor/three.module.js` | three.js r160 (MIT), vendored so the page works offline |
 | `skills/toon-3d-scene/` | The reusable skill distilled from this build |
-| `tools/` | Local server, headless screenshot harness, static self-check |
+| `tools/` | Local server, headless screenshot harness, static self-check, single-file builder |
+| `standalone/aether-toon-island.html` | One-file build: three.js, shaders and CSS inlined — double-click to open from `file://`, no server needed |
 
 Runtime dependencies: **none** beyond the vendored three.js module — `index.html` opens
 straight from any static server.
@@ -33,6 +34,21 @@ node tools/serve.mjs 8080
 ```
 
 Then open <http://localhost:8080/>.
+
+## Single-file build（单文件版）
+
+If you just want one file to double-click, use the prebuilt bundle:
+
+**[`standalone/aether-toon-island.html`](standalone/aether-toon-island.html)** — 0.9 MB,
+everything inlined (vendored three.js, all shaders, CSS), verified to render from `file://`
+with no server and no network.
+
+Rebuild it after changing `src/`:
+
+```bash
+npm i -D esbuild
+node tools/build-standalone.mjs
+```
 
 ## Controls
 
