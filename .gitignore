@@ -1,4 +1,5 @@
 node_modules/
 .preview/
+.dumate/
 *.log
-.DS_Store.dumate/
+.DS_Store
